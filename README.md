@@ -1,30 +1,23 @@
 # 拾留 PomeKeep
 
-Windows 本地资料收集与查找工具，提供剪贴板历史、截图标注、贴图、长截图、录屏、轻量笔记、OCR 和关键词搜索。
+Windows 本地资料收集与查找工具，提供剪贴板历史、截图标注、贴图、长截图、录屏、轻量笔记、OCR 和目录内容搜索。
 
 本仓库仅用于公开说明和发布附件。应用源码保存在私有仓库。GitHub 自动生成的 Source code 压缩包仅包含本仓库的 README，不包含应用源码。
 
 ## 下载
 
 - [最新正式版本](https://github.com/wmousew/PomeKeep-Releases/releases/latest)
-- [2.5.6 安装包](https://github.com/wmousew/PomeKeep-Releases/releases/download/v2.5.6/PomeKeep-2.5.6-windows-x64-setup.exe)
-- [2.5.6 便携包](https://github.com/wmousew/PomeKeep-Releases/releases/download/v2.5.6/PomeKeep-2.5.6.zip)
+- [2.7.0 安装包](https://github.com/wmousew/PomeKeep-Releases/releases/download/v2.7.0/PomeKeep-2.7.0-windows-x64-setup.exe)
+- [2.7.0 便携包](https://github.com/wmousew/PomeKeep-Releases/releases/download/v2.7.0/PomeKeep-2.7.0.zip)
 
 安装包运行安装；便携包完整解压后，运行根目录 `PomeKeep.exe`。请保留 `app`、`update` 及更新后生成的 `rollback` 目录。
 
-## 2.5.6 更新
+## 2.7.0 更新
 
-汇总 2.5.4 之后的贴图和长截图改进，2.5.5 未单独发布正式版。
-
-- 贴图置顶、多窗口、移动缩放、完整图片复制、OCR 与继续编辑标注。
-- 手动向下滚动、连续采集与自动拼接，支持预览、暂停和撤销最后一段。
-- 长图独立窗口默认 100% 原始像素，右侧缩略导航与左侧滚动联动，标注和完整输出保持原图坐标。
-- 长图分段 OCR，改善小字识别；修复长图双击、跨屏遮挡、工具栏布局及贴图双屏边缘缩放问题。
-- [完整更新说明](https://github.com/wmousew/PomeKeep-Releases/releases/tag/v2.5.6)
-
-**2.5.4 可通过应用内替换更新升级到 2.5.6，数据库保持 schema 9。** 更早且数据库格式不兼容的版本按提示使用安装包。安装升级保留用户数据，重要资料建议提前备份。
-
-长截图首期仅支持竖向向下手动滚动，高度上限 30000 像素、总像素上限 6000 万；不支持自动滚动、横向拼接或反向追加。贴图不在程序重启后自动恢复。
+- [完整更新说明](https://github.com/wmousew/PomeKeep-Releases/releases/tag/v2.7.0)
+- 在「设置 → 内容搜索」添加文件夹，即可在本机搜索文本和图片文字。用 `/di 发票` 搜图片文字，用 `/dt 关键词` 搜文本正文。`/d` 同时搜索两类内容，输入 `@目录名` 可指定目录。
+- 选中结果后按 `Alt+→` 查看命中上下文，切换命中位置或复制片段。可为每个搜索目录分别排除子目录和文件后缀。
+- [历史版本与更新说明](https://github.com/wmousew/PomeKeep-Releases/releases)
 
 ## 自动更新
 
